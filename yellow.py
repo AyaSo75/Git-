@@ -45,7 +45,6 @@ class MainWindow(QMainWindow):
 
         central_widget = QWidget()
         self.setCentralWidget(central_widget)
-
         main_layout = QVBoxLayout(central_widget)
 
         self.drawing_widget = DrawingWidget()
